@@ -1,1 +1,1 @@
-![Org](https://drive.google.com/file/d/1j3GdLKt4lRpAmxCLESXY2t1M3zLMXI4M/view?usp=drivesdk)
+![Org chart](galxy.io/Org Chart.png)
