@@ -1,1 +1,1 @@
-![Org chart](galxy.io/Org Chart.png)
+[[https://github.com/kupiakos/galxy.io/blob/master/Org Chart.png|alt=org chart]]
