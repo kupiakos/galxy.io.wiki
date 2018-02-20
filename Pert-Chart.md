@@ -1,1 +1,1 @@
-![Pert Chart](https://github.com/kupiakos/galxy.io/blob/master/PERT%20Chart%20Galxy.io%20-%20Page%201%20(1).png)
+![Pert Chart](https://github.com/kupiakos/galxy.io/blob/master/PERT%20Chart%20Galxy.io.png)
