@@ -8,7 +8,7 @@ All major user interaction and display will be through an HTML canvas, updated l
 Any game events will be pushed from the client to the server, and vice versa.
 
 ## Back-end Architecture
-Clients will be organized into rooms containing multiple people
+Clients will be organized into rooms. In each of these rooms, clients will receive updates about new events from every other client.
 
 Currently, the database can be stored all in-memory.
 However, it still should be surrounded by an object to allow for movement to databases if needed.
