@@ -22,4 +22,4 @@ They will start controlling a smaller star, which can navigate and manipulate it
 See the Product Requirements for additional information.
 
 Preview:
-![Sample with Grid](/assets/images/Sample-Grid-CompleteCircle.png)
+![Sample with Grid](https://raw.githubusercontent.com/kupiakos/galxy.io/master/assets/images/Sample-Grid-CompleteCircle.png)
