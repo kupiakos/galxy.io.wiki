@@ -1,4 +1,4 @@
-### **Testing Strategies**
+# ### **Testing Strategies**
 
 ## **Functionality:**
 As new and different features are added, the code will need to have comprehensive unit tests that throughly test the new feature. Before any new features or code is added, it must pass all the current unit tests to make sure it has not broken any other features. To avoid merge conflicts and to maintain code consistency, we will branch out different branches and only merge the code to the master branch having reviewed it with other team members.  In team code reviews, the function adding code should be reviewed as well as the unit tests, making sure they are present when needed and that they are properly tested. These features also need to be checked to make sure they follow the specified features and functionality of the requirements document.
@@ -9,8 +9,12 @@ As the size of our project grows, the complexity will grow accordingly. Thus the
 
 
 ## Specific Tests:
-Testing Physics of objects including:
-    Correct movement and interaction/collision between objects
-    Correct behavior of size of objects overtime as they grow
-    Correct behavior of death of object
+Testing physics of objects including:
+* Correct movement and interaction/collision between objects and the edge of the map
+* Correct behavior of size of objects overtime as they grow
+* Correct behavior of death of object
+* Correct behavior under high stress
 Testing User Experience:
+* Ease of logging and in and playing
+* Ease of understanding how to play the game and getting started
+
