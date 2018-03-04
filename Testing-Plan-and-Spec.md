@@ -18,3 +18,8 @@ Testing User Experience:
 * Ease of logging and in and playing
 * Ease of understanding how to play the game and getting started
 
+## Automated Tests
+Unit and integration tests should be created as described in the Style Guidelines.
+There should be a general goal of >80% code coverage.
+Automated tests will be run automatically upon each branch merge, as well as manually.
+This will be done with TravisCI running jest for unit tests and tslint to validate code formatting quality.
