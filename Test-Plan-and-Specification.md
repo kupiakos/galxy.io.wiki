@@ -4,6 +4,7 @@ and methods by which we will test our product that will help improve the quality
 
 ## Scope
 We will divide our test cases into Server and Client side test cases specifically to test those two core parts of our project. 
+Some test cases will cover both with shared server/client code.
 
 ## Functionality
 As new and different features are added, the code will need to have comprehensive unit tests that throughly test the new feature. Before any new features or code is added, it must pass all the current unit tests to make sure it has not broken any other features. To avoid merge conflicts and to maintain code consistency, we will branch out different branches and only merge the code to the master branch having reviewed it with other team members.  In team code reviews, the function adding code should be reviewed as well as the unit tests, making sure they are present when needed and that they are properly tested. These features also need to be checked to make sure they follow the specified features and functionality of the requirements document.
