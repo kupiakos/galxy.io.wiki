@@ -12,8 +12,9 @@ As new and different features are added, the code will need to have comprehensiv
 As the size of our project grows, the complexity will grow accordingly. Thus the effect of not testing properly will lead to a potentially broken app. As we build the project, we intend on minimizing the risk by planning tests during conception, implementing tests throughout development, and running the tests before merging code with the existing codebase as explained above. While conceptually creating and writing tests, we need to ensure that the tests accurately represent the state of the app. Many tests that pass, but don’t properly reflect the state are ineffective since they don’t give relevant information. Although numbers aren’t everything, we still need to make sure we have enough tests to verify we have proper coverage. In addition due to our small team, it is important that we are able to complete a viable product in the short time that we have and not be overwhelmed with too many tasks and features that won't be able to be completed or worse be completed very well. 
  
 ## Test Schedule
-Weekly: unit & integration testing by individual developers on features they are responsible for. 
-We will be essentially creating tests on the go testing the sections that we have coded according to our schedule as created previously. 
+Unit & integration testing by individual developers will be automatic on features they are responsible for.
+We will be essentially creating tests on the go testing the sections that we have coded according to our schedule as created previously.
+Other manual tests will be performed weekly on the master branch and feature branches the developers are working on.
 
 ## Automated Tests
 Unit and integration tests should be created as described in the Contribution Guidelines.
