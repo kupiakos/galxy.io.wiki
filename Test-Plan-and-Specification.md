@@ -1,15 +1,14 @@
- **Testing Strategies**
-## Objectives:
+## Objectives
 The purpose of creating this test plan is to ensure that our product runs smoothly and to help define tasks
 and methods by which we will test our product that will help improve the quality of the game that we are designing. It will helps up detect most bugs in the program and also helps us keep in focus our end product that we are striving to produce. 
 
 ## Scope
 We will divide our test cases into Server and Client side test cases specifically to test those two core parts of our project. 
 
-## **Functionality:**
+## Functionality
 As new and different features are added, the code will need to have comprehensive unit tests that throughly test the new feature. Before any new features or code is added, it must pass all the current unit tests to make sure it has not broken any other features. To avoid merge conflicts and to maintain code consistency, we will branch out different branches and only merge the code to the master branch having reviewed it with other team members.  In team code reviews, the function adding code should be reviewed as well as the unit tests, making sure they are present when needed and that they are properly tested. These features also need to be checked to make sure they follow the specified features and functionality of the requirements document.
 
-## **Risks:**
+## Risks
 As the size of our project grows, the complexity will grow accordingly. Thus the effect of not testing properly will lead to a potentially broken app. As we build the project, we intend on minimizing the risk by planning tests during conception, implementing tests throughout development, and running the tests before merging code with the existing codebase as explained above. While conceptually creating and writing tests, we need to ensure that the tests accurately represent the state of the app. Many tests that pass, but don’t properly reflect the state are ineffective since they don’t give relevant information. Although numbers aren’t everything, we still need to make sure we have enough tests to verify we have proper coverage. In addition due to our small team, it is important that we are able to complete a viable product in the short time that we have and not be overwhelmed with too many tasks and features that won't be able to be completed or worse be completed very well. 
 
 
