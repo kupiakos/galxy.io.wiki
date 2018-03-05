@@ -26,7 +26,8 @@ Testing User Experience:
 * Ease of understanding how to play the game and getting started
  
 ## Test Schedule
-Weekly: unit & integration testing by individual developers on feature they are responsible for. 
+Weekly: unit & integration testing by individual developers on features they are responsible for. 
+We will be essentially creating tests on the go testing the sections that we have coded according to our schedule as created previously. 
 
 ## Automated Tests
 Unit and integration tests should be created as described in the Style Guidelines.
