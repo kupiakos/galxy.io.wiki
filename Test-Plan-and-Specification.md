@@ -24,12 +24,12 @@ Testing physics of objects including:
 Testing User Experience:
 * Ease of logging and in and playing
 * Ease of understanding how to play the game and getting started
-
+ 
 ## Test Schedule
-Weekly: unit & integration testing by individual developers on feature they are responsible for. We will also test for coding style to be up to the standards stated in the tslint standards <a> https://palantir.github.io/tslint/rules/ </a>
+Weekly: unit & integration testing by individual developers on feature they are responsible for. 
 
 ## Automated Tests
 Unit and integration tests should be created as described in the Style Guidelines.
 There should be a general goal of >80% code coverage.
 Automated tests will be run automatically upon each branch merge, as well as manually.
-This will be done with TravisCI running jest for unit tests and tslint to validate code formatting quality.
+This will be done with TravisCI running jest for unit tests and <a href="https://palantir.github.io/tslint/rules/ ">tslint</a> to validate code formatting quality.
