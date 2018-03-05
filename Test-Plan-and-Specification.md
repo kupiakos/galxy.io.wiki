@@ -10,19 +10,6 @@ As new and different features are added, the code will need to have comprehensiv
 
 ## Risks
 As the size of our project grows, the complexity will grow accordingly. Thus the effect of not testing properly will lead to a potentially broken app. As we build the project, we intend on minimizing the risk by planning tests during conception, implementing tests throughout development, and running the tests before merging code with the existing codebase as explained above. While conceptually creating and writing tests, we need to ensure that the tests accurately represent the state of the app. Many tests that pass, but don’t properly reflect the state are ineffective since they don’t give relevant information. Although numbers aren’t everything, we still need to make sure we have enough tests to verify we have proper coverage. In addition due to our small team, it is important that we are able to complete a viable product in the short time that we have and not be overwhelmed with too many tasks and features that won't be able to be completed or worse be completed very well. 
-
-
-## Specific Tests:
-Testing physics of objects including:
-* Correct movement and interaction/collision between objects and the edge of the map
-* Correct behavior of size of objects overtime as they grow
-* Correct behavior of death of object
-* Correct behavior under high stress on the server
-* Correct storing of user score and name
-* Correct physics formulas
-Testing User Experience:
-* Ease of logging and in and playing
-* Ease of understanding how to play the game and getting started
  
 ## Test Schedule
 Weekly: unit & integration testing by individual developers on features they are responsible for. 
@@ -44,3 +31,14 @@ Every major back-end release will do a back-end stress-test.
 ## User Acceptance Testing
 The goal of user acceptance testing is to have actual software users test the software to make sure it can handle required tasks for our game. The testing will be done by all team members to make sure that it is expectable to play. Other user participants may be recruited. This testing will be accomplished through surveys of overall experience, quality and implementation of the game and the user experience as a whole.  The participants will use github issues to file bugs and undesired features or functionality. Participants will also talk to the team about the easiness of navigating through the product.
 
+## Specific Tests
+Testing physics of objects including:
+* Correct movement and interaction/collision between objects and the edge of the map
+* Correct behavior of size of objects overtime as they grow
+* Correct behavior of death of object
+* Correct behavior under high stress on the server
+* Correct storing of user score and name
+* Correct physics formulas
+Testing User Experience:
+* Ease of logging and in and playing
+* Ease of understanding how to play the game and getting started
