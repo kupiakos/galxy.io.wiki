@@ -92,6 +92,7 @@ src/ (all source files)
 |- server.ts (server main)
 |- *other server files*
 org/ (all organization-related files, not code)
+test/ (mirrored structure as src/)
 ```
 
 The `dist` folder contains all Javascript-compiled files, as well as everything in `res`.
