@@ -18,13 +18,15 @@ Testing physics of objects including:
 * Correct movement and interaction/collision between objects and the edge of the map
 * Correct behavior of size of objects overtime as they grow
 * Correct behavior of death of object
-* Correct behavior under high stress
+* Correct behavior under high stress on the server
+* Correct storing of user score and name
+* Correct physics formulas
 Testing User Experience:
 * Ease of logging and in and playing
 * Ease of understanding how to play the game and getting started
 
 ## Test Schedule
-Weekly: unit & integration testing by individual developers on feature they are responsible for.
+Weekly: unit & integration testing by individual developers on feature they are responsible for. We will also test for coding style to be up to the standards stated in the tslint standards <a> https://palantir.github.io/tslint/rules/ </a>
 
 ## Automated Tests
 Unit and integration tests should be created as described in the Style Guidelines.
