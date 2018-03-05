@@ -34,3 +34,7 @@ Unit and integration tests should be created as described in the Style Guideline
 There should be a general goal of >80% code coverage.
 Automated tests will be run automatically upon each branch merge, as well as manually.
 This will be done with TravisCI running jest for unit tests and <a href="https://palantir.github.io/tslint/rules/ ">tslint</a> to validate code formatting quality.
+
+## User Acceptance Testing
+The goal of user acceptance testing is to have actual software users test the software to make sure it can handle required tasks for our game. The testing will be done by all team members to make sure that it is expectable to play. Other user participants may be recruited. This testing will be accomplished through surveys of overall experience, quality and implementation of the game and the user experience as a whole.  The participants will use github issues to file bugs and undesired features or functionality. Participants will also talk to the team about the easiness of navigating through the product.
+
