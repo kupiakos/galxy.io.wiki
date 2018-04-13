@@ -80,17 +80,11 @@ The following project structure will be on Github:
 
 ```
 src/ (all source files)
-|- public/ (files safe to give to clients)
-   |- shared/
-      |- interfaces/
-         |- api.ts (The API definitions)
-      |- models/ (models shared between server and client)
-   |- models/ (models specific to the client)
-   |- client.ts (client main)
-   |- *other client files*
-|- models/ (models specific to the server)
-|- server.ts (server main)
-|- *other server files*
+   |- client/ (files safe to give to clients)
+      |- client.ts (client main)
+   |- server/ (the server)
+      |- app.ts
+   |- shared/ ()
 org/ (all organization-related files, not code)
 test/ (mirrored structure as src/)
 ```
